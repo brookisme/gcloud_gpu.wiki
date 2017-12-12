@@ -1,5 +1,3 @@
-###### NOTE: this takes a long time
-
 [Installing tensorflow from sources](https://www.tensorflow.org/install/install_sources) can things up quite a bit. This is especially true for CPU installs. It also gets rid of pesky warnings.
 
 ##### INSTALL BAZEL https://docs.bazel.build/versions/master/install-ubuntu.html
@@ -36,19 +34,32 @@ sudo apt-get install libcupti-dev
 
 ---
 ##### TENSORFLOW BUILD
+
+###### bazil build: this takes a long time >30 mins
 ```bash
 # CPU
 bazel build --config=opt //tensorflow/tools/pip_package:build_pip_package
 
 # GPU
 $ bazel build --config=opt --config=cuda //tensorflow/tools/pip_package:build_pip_package 
-
+```
+###### build package
+```bash
 # build package
 bazel-bin/tensorflow/tools/pip_package/build_pip_package /tmp/tensorflow_pkg
-
-# INSTALL 
+```
+###### install
+```bash
 # - do not use "sudo" as in instructions
 # - get XYZ version by ls /tmp/tensorflow_pkg/
 pip install /tmp/tensorflow_pkg/tensorflow-X.Y.Z-py2-none-any.whl
 ```
 
+---
+##### TEST INSTALL
+```bash
+# must not be in tensorflow directory
+cd ~ 
+# test
+python -c "import tensorflow as tf;print(tf.Session().run(tf.constant('Hi TF')))"
+```
