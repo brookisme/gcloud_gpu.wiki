@@ -1,3 +1,5 @@
+###### NOTE: this takes a long time
+
 [Installing tensorflow from sources](https://www.tensorflow.org/install/install_sources)
 
 ##### INSTALL BAZEL https://docs.bazel.build/versions/master/install-ubuntu.html
