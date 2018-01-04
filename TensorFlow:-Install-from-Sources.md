@@ -41,7 +41,7 @@ sudo apt-get install libcupti-dev
 bazel build --config=opt //tensorflow/tools/pip_package:build_pip_package
 
 # GPU
-$ bazel build --config=opt --config=cuda //tensorflow/tools/pip_package:build_pip_package 
+bazel build --config=opt --config=cuda //tensorflow/tools/pip_package:build_pip_package 
 ```
 ###### build package
 ```bash
