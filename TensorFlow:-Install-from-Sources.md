@@ -28,7 +28,11 @@ sudo apt-get install libcupti-dev
 ```
 
 ```bash
-# use defaults (especially for march native question)
+# if gpu install:
+#   - select y for GPU support 
+#   - for cuda location use /usr/local/cuda-9.1
+# use defaults for the rest (especially for march native question)
+
 ./configure 
 ```
 
