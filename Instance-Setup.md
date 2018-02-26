@@ -100,7 +100,7 @@ jnb
 ```
 
 
---
+---
 
 <a name="tmux">
 
@@ -123,7 +123,7 @@ git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
 popd
 ```
 
---
+---
 
 <a name="prompt">
 
