@@ -1,9 +1,10 @@
 
 1. [Local GCloud Aliases](#gcloud_alias)
-2. [SUBLIME-SFTP: Syncing Sublime with GCloud Instance](#subl_sftp)
-3. [SUBLIME-REMOTE: Managing Sublime-SFTP with Multiple Instances ](#sublr)
+2. [Syncing Sublime with GCloud Instance](#subl_sftp)
+3. [Managing Sublime-SFTP with Multiple Instances ](#sublr)
 
 <a name="gcloud_alias">
+
 ### LOCAL GCLOUD ALAISES
 
 Adding the following aliases to your .bash(rc)(\_profile). can save you a few keystrokes:
@@ -21,6 +22,7 @@ alias gstop='gcloud compute instances stop'
 ---
 
 <a name="subl_sftp">
+
 ### SUBLIME-SFTP
 
 The [SUBLIME-SFTP](https://wbond.net/sublime_packages/sftp) makes it easy to sync your local Sublime with a remote instance. The following is a template to use when setting up your `sftp-config.json` file to work with your GCloud instance.
@@ -64,6 +66,7 @@ The [SUBLIME-SFTP](https://wbond.net/sublime_packages/sftp) makes it easy to syn
 ---
 
 <a name="sublr">
+
 ### SUBLIME-REMOTE
 
 I often use multiple machines. A cpu for dev and gpu for training creating the need for multiple configs, for instance
