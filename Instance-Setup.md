@@ -4,7 +4,7 @@
 2. [IP Config](#ip)
 3. [Jupyter Notebook](#jupyter)
 3. [Tmux](#tmux)
-3. [GIT Pretty Prompt](#prompt)
+3. [Pretty Prompt](#prompt)
 3. [GIT, DescartesLabs, ...](#other)
 
 
@@ -127,7 +127,7 @@ popd
 
 <a name="prompt">
 
-### GIT PRETTY PROMPT
+### PRETTY PROMPT
 
 Add the following to your bashrc in order to:
 
