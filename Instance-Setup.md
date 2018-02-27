@@ -3,10 +3,10 @@
 1. [Run Setup](#script)
 2. [IP Config](#ip)
 3. [Jupyter Notebook](#jupyter)
-3. [Tmux](#tmux)
-3. [Pretty Prompt](#prompt)
-3. [GIT, DescartesLabs, ...](#other)
-
+4. [TMUX](#tmux)
+5. [Pretty Prompt](#prompt)
+6. [Other](#other)
+7. [Persistent Disk](#pdisk)
 
 ---
 
@@ -123,6 +123,8 @@ git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
 popd
 ```
 
+Consider adding a [layout](https://github.com/brookisme/tmux-setup#layouts) too!
+
 ---
 
 <a name="prompt">
@@ -194,7 +196,7 @@ PROMPT_COMMAND='PS1="$(conda_env)${c_user}\u${c_reset}@${c_user}\h${c_reset}:${c
 
 <a name="other">
 
-### GIT PRETTY PROMPT
+### Other stuff
 
 ###### GIT (password only every 12 hours)
 
@@ -214,3 +216,27 @@ descarteslabs auth login
 ```
 
 ---
+
+<a name='pdisk'></a>
+
+You may want to consider having a smaller disk size and attaching a large [persistent disk](https://cloud.google.com/compute/docs/disks/add-persistent-disk)
+
+```bash
+# create/attach disk
+gcloud compute disks create <DISK_NAME> --size 200 --type pd-standard
+gcloud compute instances attach-disk <INSTANCE_NAME> --disk <DISK_NAME>
+
+#
+# format/mount disk (ssh to instance)
+#
+
+# get DISK_ID (~sdb)
+sudo lsblk 
+
+# format disk
+sudo mkfs.ext4 -m 0 -F -E lazy_itable_init=0,lazy_journal_init=0,discard /dev/<DISK_ID>
+
+# mount disk at "/data"
+sudo mkdir /data
+sudo mount -o discard,defaults /dev/<DISK_ID> /data
+```

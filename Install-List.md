@@ -62,21 +62,12 @@ Note the installation of the various "geo-tools" as well as tensorflow can be sk
 - `gc` = `git commit`
 - `vibash` = `vi ~/.bashrc`
 - `sourcebash` = `. ~/.bashrc`
-- `jnb` launches a python notebook
+- `jnb` = `jupyter notebook --ip=0.0.0.0 --port=8888 --no-browser
+`
 - the python-2 environment is called py2 (`source activate py2`)
-- `source activate` is aliased by `sa`
-- `source deactivate` is aliased by `sd`
+-  `sa` = `source activate`
+-  `sd` = `source deactivate`
 - `kerastf`,`kerasth` switch the keras backend to tensorflow,theano respectively
-
-```bash
-# example: go to py2
-$ sa py2
-$ kerasth
-
-# return to default py3
-$ sd
-$ kerastf
-```
 
 ##### DATA/WEIGHTS
 
