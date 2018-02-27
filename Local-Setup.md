@@ -5,7 +5,7 @@
 
 ---
 
-<a name="gcloud_alias">
+<a name="gcloud_alias"></a>
 
 ### LOCAL GCLOUD ALAISES
 
@@ -23,7 +23,7 @@ alias gstop='gcloud compute instances stop'
 
 ---
 
-<a name="subl_sftp">
+<a name="subl_sftp"></a>
 
 ### SUBLIME-SFTP
 
@@ -67,7 +67,7 @@ The [SUBLIME-SFTP](https://wbond.net/sublime_packages/sftp) makes it easy to syn
 
 ---
 
-<a name="sublr">
+<a name="sublr"></a>
 
 ### SUBLIME-REMOTE
 

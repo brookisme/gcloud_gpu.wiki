@@ -10,7 +10,7 @@
 
 ---
 
-<a name="script">
+<a name="script"></a>
 
 ### SETUP SCRIPT
 
@@ -51,7 +51,7 @@ You can choose to install with TensorFlow or, if you are going to [install from 
 
 ---
 
-<a name="ip">
+<a name="ip"></a>
 
 ### IP CONFIG
 
@@ -68,7 +68,7 @@ Reserving a static-ip will ensure the IP-Address for your instance will not chan
 
 ---
 
-<a name="jupyter">
+<a name="jupyter"></a>
 
 ### JUPYTER
 
@@ -102,7 +102,7 @@ jnb
 
 ---
 
-<a name="tmux">
+<a name="tmux"></a>
 
 ### [TMUX-SETUP](https://github.com/brookisme/tmux-setup)
 
@@ -127,7 +127,7 @@ Consider adding a [layout](https://github.com/brookisme/tmux-setup#layouts) too!
 
 ---
 
-<a name="prompt">
+<a name="prompt"></a>
 
 ### PRETTY PROMPT
 
@@ -194,7 +194,7 @@ PROMPT_COMMAND='PS1="$(conda_env)${c_user}\u${c_reset}@${c_user}\h${c_reset}:${c
  
 ---
 
-<a name="other">
+<a name="other"></a>
 
 ### Other stuff
 
@@ -207,9 +207,9 @@ git config --global credential.helper 'cache --timeout=43200'
 
 ###### DESCARTES LABS
 ```
-# descarteslabs (i had to use sudo -- note this is bad practice)
+# descarteslabs
 pip install descarteslabs
-# - or latest dev version
+# --OR-- latest dev version
 pip install -U git+https://github.com/descarteslabs/descarteslabs-python.git
 # authorize
 descarteslabs auth login
@@ -218,6 +218,8 @@ descarteslabs auth login
 ---
 
 <a name='pdisk'></a>
+
+### PERSISTENT DISK
 
 You may want to consider having a smaller disk size and attaching a large [persistent disk](https://cloud.google.com/compute/docs/disks/add-persistent-disk)
 
