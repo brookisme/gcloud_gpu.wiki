@@ -9,7 +9,7 @@ Note the installation of the various "geo-tools" as well as tensorflow can be sk
 3. [Aliases, DIRs, Etc...](#alias_env)
 
 
-<a name='py3'>
+<a name='py3'></a>
 
 ---
 
@@ -39,7 +39,7 @@ Note the installation of the various "geo-tools" as well as tensorflow can be sk
 - geopandas
 
 
-<a name='py2'>
+<a name='py2'></a>
 
 ---
 
@@ -49,7 +49,7 @@ Note the installation of the various "geo-tools" as well as tensorflow can be sk
 - libgcc
 - bcolz
 
-<a name='alias_env'>
+<a name='alias_env'></a>
 
 ---
 
