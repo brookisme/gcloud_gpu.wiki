@@ -25,60 +25,13 @@ alias gstop='gcloud compute instances stop'
 
 <a name="subl_sftp"></a>
 
-### SUBLIME-SFTP
+### SUBLIME-SFTP & SUBLIME-REMOTE
 
-The [SUBLIME-SFTP](https://wbond.net/sublime_packages/sftp) makes it easy to sync your local Sublime with a remote instance. The following is a template to use when setting up your `sftp-config.json` file to work with your GCloud instance.
+The [SUBLIME-SFTP](https://wbond.net/sublime_packages/sftp) makes it easy to sync your local Sublime with a remote instance by simply adding a config file (`sftp-config.json`).
 
-*NOTE: If you don't reserve a static-ip you are going to have to update the ip-address each time.  With new ip's first log in through gcloud cli to accept private key.*
+Often I use multiple machines, a CPU for dev and GPU for training, creating the need for multiple config files. [SublimeRemote](https://github.com/brookisme/sublr) is an easy way to manage multiple sftp-configs. 
 
-```json
-// example sftp-config.json
-// pro-tip: 
-//    if you are using on multiple instances put the name 
-//    of the instance in a comment and use the sublremote cmd
-{
-    "type": "sftp",
-    "sync_down_on_open": false,
-    "upload_on_save":true,
-    "host": "<INSTANCE-IP-ADDRESS>",
-    "remote_path": "<PATH-TO-SYNCED-REMOTE-DIR>",
-    "user": "brook",
-    "port":22,
-    "ignore_regexes":[
-        "/data/",
-        "/.kaggle-cli/",
-        "\\.sublime-(project|workspace)", 
-        "sftp-config(-alt\\d?)?\\.json", 
-        "sftp-settings\\.json", "/venv/", 
-        "\\.svn", 
-        "\\.hg", 
-        "\\.git/", 
-        "\\.bzr", 
-        "_darcs", 
-        "CVS", 
-        "\\.DS_Store", 
-        "Thumbs\\.db", 
-        "desktop\\.ini"],
-    "connect_timeout": 30,
-    "ssh_key_file": "~/.ssh/google_compute_engine"
-}
-```
-
-
----
-
-<a name="sublr"></a>
-
-### SUBLIME-REMOTE
-
-I often use multiple machines. A cpu for dev and gpu for training creating the need for multiple configs, for instance
-
-```
-cpu.sftp-config.json
-gpu.sftp-config.json
-```
-
-[SublimeRemote](https://github.com/brookisme/sublr) is an easy way to manage multiple sftp-configs. Here's a quick example of some of the functionality:
+Here's a quick example of some of the functionality:
 
 ```bash
 # create configurations for a cpu and gpu
