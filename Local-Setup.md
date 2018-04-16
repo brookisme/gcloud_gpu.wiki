@@ -1,7 +1,6 @@
 
 1. [Local GCloud Aliases](#gcloud_alias)
 2. [Syncing Sublime with GCloud Instance](#subl_sftp)
-3. [Managing Sublime-SFTP with Multiple Instances ](#sublr)
 
 ---
 
