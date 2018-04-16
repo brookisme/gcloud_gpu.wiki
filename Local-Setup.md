@@ -78,53 +78,20 @@ cpu.sftp-config.json
 gpu.sftp-config.json
 ```
 
-Adding the following to function to your .bash(rc)(\_profile) makes switching between setups easy. 
+[SublimeRemote](https://github.com/brookisme/sublr) is an easy way to manage multiple sftp-configs. Here's a quick example of some of the functionality:
 
 ```bash
-# SUBLIME-REMOTE FUNCTION
-function sublremote {
-    if [[ "$1" = "off"  ]]
-    then
-        echo "SUBL-REMOTE: OFF"
-        if [[ -f sftp-config.json  ]]
-        then
-           mv sftp-config.json sftp-config.json.bak
-        fi
-    elif [[ "$1" = "open" ]]; then
-        ip=$( cat sftp-config.json | grep host | xargs sh -c 'echo ${1%,}' )
-        url="http://"$ip":8888"
-        echo "SUBL-REMOTE: OPENING URL ( "$url" )"
-        python -m webbrowser -t $url
-    elif [[  -f $1.sftp-config.json ]]
-    then
-        if [[ -f sftp-config.json  ]]
-        then
-           mv sftp-config.json sftp-config.json.bak
-        fi      
-        echo "SUBL-REMOTE: CONNECT < $1 >"
-        cp $1.sftp-config.json sftp-config.json
-    else
-        echo "SUBL-REMOTE: ERROR < config <$1.sftp-config.json> does not exist >"
-    fi
-}
-
-# SUBLIME-REMOTE ALIAS
-function sublr {
-    sublremote $1
-}
-```
-
-Now you can switch syncing and turn off syncing like so...
-
-```bash
-# sync with "cpu"-remote
-$ sublr cpu
-# sync with "gpu"-remote
-$ sublr gpu
-# disable syncing
-$ sublr off
-# open port 8888 for the ip-address of the current remote
-$ sublr open
+# create configurations for a cpu and gpu
+sublr create cpu 12.345.678.910 path/to/code/base
+sublr create gpu 10.987.654.321 path/to/code/base
+# turn on syncing with the cpu
+sublr init cpu
+# turn off syncing
+sublr off
+# remove config for the gpu
+sublr remove gpu
+# open a port for the current remote in web-browser
+sublr open
 ```
 
 ---
