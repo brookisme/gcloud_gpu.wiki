@@ -26,7 +26,7 @@ alias gstop='gcloud compute instances stop'
 
 ### SUBLIME-SFTP & SUBLIME-REMOTE
 
-The [SUBLIME-SFTP](https://wbond.net/sublime_packages/sftp) makes it easy to sync your local Sublime with a remote instance by simply adding a config file (`sftp-config.json`).
+The [SUBLIME-SFTP](https://wbond.net/sublime_packages/sftp) plugin makes it easy to sync your local Sublime with a remote instance by simply adding a config file (`sftp-config.json`).
 
 Often I use multiple machines, a CPU for dev and GPU for training, creating the need for multiple config files. [SublimeRemote](https://github.com/brookisme/sublr) is an easy way to manage multiple sftp-configs. 
 
