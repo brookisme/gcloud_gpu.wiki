@@ -10,10 +10,10 @@ After signing up you can download cudnn from here [https://developer.nvidia.com/
 
 ```bash
 # download cudnn v7
-wget https://storage.googleapis.com/bgw-public/cudnn/9.2/cudnn-9.2-linux-x64-v7.tgz
+wget https://storage.googleapis.com/bgw-public/cudnn/9.2/cudnn-9.2-linux-x64-v7.1.tgz
 
 # unpack
-tar zxvf cudnn-9.2-linux-x64-v7.tgz 
+tar zxvf cudnn-9.2-linux-x64-v7.1.tgz 
 
 # move cuda to usr/local
 sudo mv cuda/lib64/* /usr/local/cuda-9.2/lib64/
