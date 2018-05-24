@@ -20,7 +20,7 @@ sudo mv cuda/lib64/* /usr/local/cuda-9.2/lib64/
 sudo mv cuda/include/* /usr/local/cuda-9.2/include/
 
 # soft link /usr/local/cuda-9.2 to /usr/local/cuda
-ln -s /usr/local/cuda-9.2 /usr/local/cuda
+sudo ln -s /usr/local/cuda-9.2 /usr/local/cuda
 
 # install samples
 cuda-install-samples-9.2.sh  ~ 

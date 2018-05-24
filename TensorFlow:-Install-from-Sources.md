@@ -47,16 +47,19 @@ bazel build --config=opt //tensorflow/tools/pip_package:build_pip_package
 # GPU
 bazel build --config=opt --config=cuda //tensorflow/tools/pip_package:build_pip_package 
 ```
+
 ###### build package
 ```bash
 # build package
 bazel-bin/tensorflow/tools/pip_package/build_pip_package /tmp/tensorflow_pkg
 ```
+
 ###### install
 ```bash
 # - do not use "sudo" as in instructions
-# - get XYZ version by ls /tmp/tensorflow_pkg/
-pip install /tmp/tensorflow_pkg/tensorflow-X.Y.Z-py2-none-any.whl
+# pip install --ignore-installed/tmp/tensorflow_pkg/tensorflow-X.Y.Z-py2-none-any.whl
+# - get XYZ by "tabbing" /tmp/tensorflow_pkg/ directory ...
+pip install --ignore-installed/tmp/tensorflow_pkg/
 ```
 
 ---
