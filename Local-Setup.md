@@ -45,7 +45,7 @@ file3 100% 27KB     26.6KB/s  00:00
 # or if the directory already exists and you want a safe copy
 #
 ~/path/to/dir$ mkdir cpu
-~/path/to/dir$ gccp cpu-a . cpu/*
+~/path/to/dir$ gccp cpu-a cpu *
 ```  
 
 ---
